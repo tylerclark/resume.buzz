@@ -34,7 +34,7 @@
     "commit-msg": "pnpm exec commitlint --edit \"$1\""
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "^0.137.0",
+    "@anthropic-ai/sdk": "^1.25.0",
     "@mendable/firecrawl-js": "^4.61.0",
     "@neondatabase/serverless": "^1.2.2",
     "@react-pdf/renderer": "^4.9.2",
